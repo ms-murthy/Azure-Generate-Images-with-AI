@@ -257,3 +257,13 @@ Image generation is billed per image. A few test images usually cost only a few 
 ## 🙏 Acknowledgements
 
 Built as part of the **K21Academy** hands-on lab series on Azure AI.
+
+--
+
+### 👤 Author
+
+**[Your Name]**, AI/ML Engineer
+🔗 [LinkedIn](https://www.linkedin.com/in/mmurthy25) · 💻 [GitHub](https://github.com/ms-murthy)
+
+⭐ If you found this project useful, consider giving it a star!
+
