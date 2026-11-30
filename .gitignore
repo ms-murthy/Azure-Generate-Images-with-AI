@@ -1,3 +1,6 @@
 obj
 bin
 *.sln
+# Local environment
+.venv/
+__pycache__/
